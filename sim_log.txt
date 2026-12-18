@@ -1,0 +1,22 @@
+VCD info: dumpfile wave.vcd opened for output.
+T01 PASS reset=0 enable=0 a=0 b=0 expected=0 observed=0
+T02 PASS reset=0 enable=0 a=0 b=1 expected=0 observed=0
+T03 PASS reset=0 enable=0 a=1 b=0 expected=0 observed=0
+T04 PASS reset=0 enable=0 a=1 b=1 expected=0 observed=0
+T05 PASS reset=0 enable=1 a=0 b=0 expected=0 observed=0
+T06 PASS reset=0 enable=1 a=0 b=1 expected=0 observed=0
+T07 PASS reset=0 enable=1 a=1 b=0 expected=0 observed=0
+T08 PASS reset=0 enable=1 a=1 b=1 expected=1 observed=1
+T09 PASS reset=1 enable=0 a=0 b=0 expected=0 observed=0
+T10 PASS reset=1 enable=0 a=0 b=1 expected=0 observed=0
+T11 PASS reset=1 enable=0 a=1 b=0 expected=0 observed=0
+T12 PASS reset=1 enable=0 a=1 b=1 expected=0 observed=0
+T13 PASS reset=1 enable=1 a=0 b=0 expected=0 observed=0
+T14 PASS reset=1 enable=1 a=0 b=1 expected=0 observed=0
+T15 PASS reset=1 enable=1 a=1 b=0 expected=0 observed=0
+T16 PASS reset=1 enable=1 a=1 b=1 expected=0 observed=0
+SUMMARY (practice-data.csv): 16 passed, 0 failed
+V01 NORMAL    reset=0 enable=1 a=1 b=1  expected=1 observed=1 -> PASS
+V02 MISSING   reset=0 enable=1 a=1 b=x  expected=x observed=x -> PASS
+V03 VIOLATION reset=1 enable=1 a=1 b=1  expected=0 observed=0 -> PASS
+tb.v:55: $finish called at 190000 (1ps)

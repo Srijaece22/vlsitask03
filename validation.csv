@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1),1,1,PASS,sim_log.txt line "V01 NORMAL" (also T08 line)
+T02,Missing or empty input (input_b = x),x (unknown; documented assumption),x,PASS,sim_log.txt line "V02 MISSING"
+T03,Constraint violation (reset=1 with enable=1 a=1 b=1),0,0,PASS,sim_log.txt line "V03 VIOLATION"
